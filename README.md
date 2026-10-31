@@ -27,7 +27,7 @@
   <b>💼 7.8+ Years in IT Infrastructure</b> &nbsp;|&nbsp; 
   <b>☁️ 4.8+ Years in Azure Cloud & DevSecOps</b> &nbsp;|&nbsp; 
   <b>🏢 Client Experience: Bharti Airtel & Devyani International</b> &nbsp;|&nbsp; 
-  <b>📍 Gurgaon, India</b>
+  <b>📍 Bengaluru, India</b>
 </p>
 
 > *"Designing and automating resilient cloud platforms with Infrastructure as Code, zero-downtime CI/CD pipelines, robust governance, and FinOps optimization."*
