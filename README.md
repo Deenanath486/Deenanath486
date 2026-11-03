@@ -38,7 +38,7 @@
 
 ## 🎯 Executive Profile & Core Philosophy
 
-Accomplished **Senior DevOps / DevSecOps Engineer & Azure Cloud Architect** with 7.8+ years of expertise in **Enterprise Cloud Infrastructure, Hands-on Modular Terraform Automation, 100+ Workload Migrations, Governance, and FinOps**.
+Accomplished **DevOps Engineer / DevSecOps Engineer & Azure Cloud Architect** with 7.8+ years of expertise in **Enterprise Cloud Infrastructure, Hands-on Modular Terraform Automation, 100+ Workload Migrations, Governance, and FinOps**.
 
 Specialized in building platforms that are **Scalable, Robust, Secure, Portable, Governed, Highly Available, and Cost-Optimized**.
 
