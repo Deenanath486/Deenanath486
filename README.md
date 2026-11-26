@@ -24,8 +24,8 @@
 </p>
 
 <p align="center">
-  <b>💼 7.8+ Years in IT Infrastructure</b> &nbsp;|&nbsp; 
-  <b>☁️ 4.8+ Years in Azure Cloud & DevSecOps</b> &nbsp;|&nbsp; 
+  <b>💼 7.10+ Years in IT Infrastructure</b> &nbsp;|&nbsp; 
+  <b>☁️ 4.10+ Years in Azure Cloud & DevSecOps</b> &nbsp;|&nbsp; 
   <b>🏢 Client Experience: Bharti Airtel & Devyani International</b> &nbsp;|&nbsp; 
   <b>📍 Bengaluru, India</b>
 </p>
