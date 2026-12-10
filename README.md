@@ -234,7 +234,7 @@ Open to senior opportunities in **DevOps Engineering**, **Azure Cloud Architectu
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deenanath-yadav-495110146)
 [![Email](https://img.shields.io/badge/Email-deenanathyadav106%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deenanathyadav106@gmail.com)
 [![Call](https://img.shields.io/badge/Call-+91--8960684405-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+918960684405)
-[![View & Download Resume](https://img.shields.io/badge/View%20%26%20Download-Resume_PDF-E50914?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/Deenanath486/Deenanath486/blob/main/Deenanath_DevOps2026.pdf)
+[![View & Download Resume](https://img.shields.io/badge/View%20%26%20Download-Resume_PDF-E50914?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/Deenanath486/Deenanath486/blob/main/Deenanath_Yadav_DevOps026.pdf)
 
 *⚡ "Architecting resilient foundations, automating delivery, and securing enterprise cloud journeys." ⚡*
 
